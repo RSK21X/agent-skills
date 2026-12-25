@@ -1,0 +1,13 @@
+interface:
+  display_name: 小游戏设计与开发工坊
+  short_description: 从玩法、横竖屏和图标交互，到 2D 绘制、3D 建模、WebGL 渲染与试玩验收
+  default_prompt: 使用 $mini-game-studio 根据玩法选择视角、屏幕方向和技术方案，制作可试玩的小游戏，用场景与图标引导操作。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
